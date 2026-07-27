@@ -1,2 +1,1 @@
-# gestionec
-Sistema de Gestión de Empresas y facturación electrónica
+# Sistema de Gestion de Empresas (GestionEC)
